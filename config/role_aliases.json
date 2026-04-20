@@ -1,0 +1,18 @@
+{
+  "roles": [
+    { "keyword": "1002", "role_id": "1002", "role_name": "女主" },
+    { "keyword": "1003", "role_id": "1003", "role_name": "渣男" },
+    { "keyword": "1004", "role_id": "1004", "role_name": "渣女" },
+    { "keyword": "1005", "role_id": "1005", "role_name": "管家" },
+    { "keyword": "1006", "role_id": "1006", "role_name": "律师" },
+    { "keyword": "1007", "role_id": "1007", "role_name": "闺蜜" },
+    { "keyword": "1008", "role_id": "1008", "role_name": "小杰特" },
+    { "keyword": "1009", "role_id": "1009", "role_name": "管理员" },
+    { "keyword": "1011", "role_id": "1011", "role_name": "男一" },
+    { "keyword": "1012", "role_id": "1012", "role_name": "男二" },
+    { "keyword": "1013", "role_id": "1013", "role_name": "男三" },
+    { "keyword": "1014", "role_id": "1014", "role_name": "未婚妻" },
+    { "keyword": "1015", "role_id": "1015", "role_name": "混混A" },
+    { "keyword": "1016", "role_id": "1016", "role_name": "混混B" }
+  ]
+}

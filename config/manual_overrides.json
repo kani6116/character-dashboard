@@ -1,0 +1,20 @@
+{
+  "overrides": [
+    { "role_id": "1002", "role_name": "女主", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1003", "role_name": "渣男", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1004", "role_name": "渣女", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1005", "role_name": "管家", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1006", "role_name": "律师", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1007", "role_name": "闺蜜", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1008", "role_name": "小杰特", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1009", "role_name": "管理员", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1011", "role_name": "男一", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1013", "role_name": "男三", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1014", "role_name": "未婚妻", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1015", "role_name": "混混A", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1016", "role_name": "混混B", "form": "Q版", "stage": "动画", "status": "已完成", "effective_date": "2026-04-20", "source": "截至4/20人工修正", "note": "Q版动画全部做完" },
+    { "role_id": "1007", "role_name": "闺蜜", "form": "正比", "stage": "特殊动作", "status": "进行中", "effective_date": "2026-04-20", "source": "外包口径", "note": "立绘特殊动作外包中" },
+    { "role_id": "1011", "role_name": "男一", "form": "正比", "stage": "特殊动作", "status": "进行中", "effective_date": "2026-04-20", "source": "外包口径", "note": "立绘特殊动作外包中" },
+    { "role_id": "1012", "role_name": "男二", "form": "正比", "stage": "特殊动作", "status": "已完成", "effective_date": "2026-04-23", "source": "截至4/20人工修正", "note": "4/21开始内部制作预计周三完成" }
+  ]
+}

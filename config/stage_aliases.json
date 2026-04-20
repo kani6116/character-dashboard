@@ -1,0 +1,8 @@
+{
+  "stages": [
+    { "keyword": "立绘", "stage": "立绘" },
+    { "keyword": "跑图", "stage": "跑图" },
+    { "keyword": "特殊动作", "stage": "特殊动作" },
+    { "keyword": "动画", "stage": "动画" }
+  ]
+}
